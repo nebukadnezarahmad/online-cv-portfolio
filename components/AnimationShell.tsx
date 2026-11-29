@@ -38,18 +38,40 @@ export default function AnimationShell({ children }: { children: ReactNode }) {
             { y: 70, rotation: 4, scale: 0.92, opacity: 0, duration: 1.35 },
             0.18,
           );
-        if (desktop)
-          gsap.fromTo(".hero-artboard", { scale: 1, rotation: 0 }, {
-            scale: 1.16,
-            rotation: -1.5,
-            ease: "none",
-            scrollTrigger: {
-              trigger: ".hero",
-              start: "top top",
-              end: "bottom top",
-              scrub: 0.7,
-            },
-          });
+        if (desktop) {
+          const hero = element.querySelector<HTMLElement>(".hero");
+          const board = element.querySelector<HTMLElement>(".hero-artboard");
+          if (hero && board) {
+            const boardCenter = () => {
+              const rect = board.getBoundingClientRect();
+              const heroRect = hero.getBoundingClientRect();
+              return {
+                x: window.innerWidth / 2 - (rect.left + rect.width / 2) + Number(gsap.getProperty(board, "x")),
+                y: window.innerHeight / 2 - (rect.top + rect.height / 2 - heroRect.top) + Number(gsap.getProperty(board, "y")),
+              };
+            };
+            gsap.timeline({
+              scrollTrigger: {
+                trigger: ".hero-scroll",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 0.8,
+                invalidateOnRefresh: true,
+              },
+            })
+              .to(".hero-copy", { autoAlpha: 0, y: -75, duration: 0.4 }, 0.06)
+              .to(".profile-visual figcaption", { autoAlpha: 0, y: 25, duration: 0.3 }, 0.08)
+              .to(board, {
+                x: () => boardCenter().x,
+                y: () => boardCenter().y,
+                scale: () => Math.max(window.innerWidth / board.offsetWidth, window.innerHeight / board.offsetHeight) * 1.025,
+                borderRadius: 0,
+                ease: "none",
+                duration: 0.88,
+              }, 0)
+              .to(".hero-scroll-message", { autoAlpha: 1, y: 0, duration: 0.23 }, 0.71);
+          }
+        }
         gsap.to(".reading-progress span", {
           scaleX: 1,
           ease: "none",
