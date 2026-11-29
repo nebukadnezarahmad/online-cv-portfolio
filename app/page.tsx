@@ -4,6 +4,7 @@ import Profile from "@/components/Profile";
 import About from "@/components/About";
 import ExperienceSection from "@/components/ExperienceSection";
 import ResumeSections from "@/components/ResumeSections";
+import CapabilityStack from "@/components/CapabilityStack";
 import PortfolioProjects from "@/components/PortfolioProjects";
 import ArtworkGallery from "@/components/ArtworkGallery";
 import AchievementsContact from "@/components/AchievementsContact";
@@ -25,6 +26,7 @@ export default function Home() {
           <About />
           <ExperienceSection />
           <ResumeSections />
+          <CapabilityStack />
           <PortfolioProjects />
           <ArtworkGallery />
           <AchievementsContact />

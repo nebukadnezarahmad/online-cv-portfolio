@@ -4,3 +4,7 @@ export const motionTokens = {
   distance: { sm: 8, md: 16, lg: 24 },
   scale: { press: 0.96 },
 };
+
+export const springs = {
+  gentle: { type: "spring" as const, stiffness: 140, damping: 22 },
+};
