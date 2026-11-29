@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { asset } from "@/lib/paths";
+import HeroReel from "@/components/HeroReel";
 
 export default function Profile() {
   return (
@@ -68,31 +68,7 @@ export default function Profile() {
         </div>
         <div className="portrait-entrance">
           <figure className="profile-visual">
-            <div className="hero-artboard">
-              <span className="hero-artboard-top" aria-hidden="true">
-                <span>Desain, digital, dan cerita.</span>
-                <span>01 / 03</span>
-              </span>
-              <span className="hero-artboard-word" aria-hidden="true">CREATE</span>
-              <div className="hero-preview hero-preview--felsius" aria-hidden="true">
-                <Image src={asset("assets/felsius.webp")} width={500} height={650} alt="" />
-              </div>
-              <div className="hero-preview hero-preview--sigap" aria-hidden="true">
-                <Image src={asset("assets/sigap-preview.jpg")} width={620} height={400} alt="" />
-              </div>
-              <Image
-                className="hero-person"
-                src={asset("assets/profile.webp")}
-                width={1155}
-                height={775}
-                alt="Nebukadnezar Ahmad memegang kamera"
-                priority
-              />
-              <span className="hero-artboard-bottom" aria-hidden="true">
-                <span>Creative direction</span>
-                <span>Indonesia · 2026</span>
-              </span>
-            </div>
+            <HeroReel />
             <figcaption>
               <span className="photo-caption">
                 Membuat hal yang berguna
