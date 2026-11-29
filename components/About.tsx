@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { asset } from "@/lib/paths";
 
 const summary =
@@ -40,6 +41,16 @@ export default function About() {
             rel="noopener"
           >
             Buka portofolio lengkap <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div className="about-work" aria-label="Cuplikan karya saya">
+          <a className="about-work-card about-work-card--photo" href="#karya">
+            <Image src={asset("assets/photography-culture.webp")} alt="Dokumentasi kegiatan budaya" fill sizes="(max-width: 700px) 100vw, 55vw" />
+            <span><small>01 / DOKUMENTASI</small> Menangkap cerita <b aria-hidden="true">↗</b></span>
+          </a>
+          <a className="about-work-card about-work-card--web" href="#website">
+            <Image src={asset("assets/sigap-preview.jpg")} alt="Tampilan platform SIGAP" fill sizes="(max-width: 700px) 100vw, 45vw" />
+            <span><small>02 / PRODUK DIGITAL</small> Membangun solusi <b aria-hidden="true">↗</b></span>
           </a>
         </div>
         <div className="skill-ribbon" aria-hidden="true">

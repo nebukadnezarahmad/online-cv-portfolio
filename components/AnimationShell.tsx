@@ -37,6 +37,21 @@ export default function AnimationShell({ children }: { children: ReactNode }) {
             ".portrait-entrance",
             { y: 70, rotation: 4, scale: 0.92, opacity: 0, duration: 1.35 },
             0.18,
+          )
+          .from(
+            ".hero-preview--felsius",
+            { x: -55, y: 35, rotation: -22, opacity: 0, duration: 1.1 },
+            0.6,
+          )
+          .from(
+            ".hero-preview--sigap",
+            { x: 55, y: 35, rotation: 20, opacity: 0, duration: 1.1 },
+            0.7,
+          )
+          .from(
+            ".hero-person",
+            { y: 65, scale: 0.96, opacity: 0, duration: 1.1 },
+            0.55,
           );
         if (desktop)
           gsap.fromTo(
@@ -90,7 +105,7 @@ export default function AnimationShell({ children }: { children: ReactNode }) {
           },
         });
         const reveals = element.querySelectorAll<HTMLElement>(
-          ".section-heading:not(#pengalaman .section-heading), .education-card, .skills-grid > article, .work-card, .award-list > article, .contact-intro",
+          ".section-heading:not(#pengalaman .section-heading), .about-work-card, .education-card, .skills-grid > article, .work-card, .award-list > article, .contact-intro",
         );
         reveals.forEach((target) => {
           gsap.from(target, {

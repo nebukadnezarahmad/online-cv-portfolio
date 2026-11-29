@@ -8,6 +8,7 @@ import "./styles/cinematic.css";
 import "./styles/studio.css";
 import "./styles/remodel.css";
 import "./styles/capabilities.css";
+import "./styles/intro-refresh.css";
 
 export const metadata: Metadata = {
   title: "Nebukadnezar Ahmad | CV & Portofolio",

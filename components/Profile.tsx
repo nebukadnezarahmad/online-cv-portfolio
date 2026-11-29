@@ -10,7 +10,7 @@ export default function Profile() {
         aria-labelledby="profile-title"
       >
         <div className="hero-copy">
-          <p className="intro">Nebukadnezar Ahmad · Desain, digital, dan kepemimpinan kreatif</p>
+          <p className="intro">PORTOFOLIO / NEBUKADNEZAR AHMAD</p>
           <h1 id="profile-title">
             <span className="hero-line-wrap">
               <span className="hero-line">Ide yang jelas.</span>
@@ -68,32 +68,41 @@ export default function Profile() {
         </div>
         <div className="portrait-entrance">
           <figure className="profile-visual">
-            <div className="portrait-circle">
+            <div className="hero-artboard">
+              <span className="hero-artboard-top" aria-hidden="true">
+                <span>Desain, digital, dan cerita.</span>
+                <span>01 / 03</span>
+              </span>
+              <span className="hero-artboard-word" aria-hidden="true">CREATE</span>
+              <div className="hero-preview hero-preview--felsius" aria-hidden="true">
+                <Image src={asset("assets/felsius.webp")} width={500} height={650} alt="" />
+              </div>
+              <div className="hero-preview hero-preview--sigap" aria-hidden="true">
+                <Image src={asset("assets/sigap-preview.jpg")} width={620} height={400} alt="" />
+              </div>
               <Image
-                src={asset("assets/pas-foto-nebukadnezar.png")}
-                width={860}
-                height={1152}
-                alt="Pas foto Nebukadnezar Ahmad mengenakan jas hitam dan dasi"
+                className="hero-person"
+                src={asset("assets/profile.webp")}
+                width={1155}
+                height={775}
+                alt="Nebukadnezar Ahmad memegang kamera"
                 priority
               />
+              <span className="hero-artboard-bottom" aria-hidden="true">
+                <span>Creative direction</span>
+                <span>Indonesia · 2026</span>
+              </span>
             </div>
             <figcaption>
               <span className="photo-caption">
-                Mahasiswa Teknik Informatika
+                Membuat hal yang berguna
                 <br />
-                Institut Teknologi PLN.
+                dan terasa dekat.
               </span>
               <span className="profile-location">
                 <span aria-hidden="true">⌖</span> Sumatera Selatan, Indonesia
               </span>
             </figcaption>
-            <div className="portrait-note">
-              <span aria-hidden="true">✦</span>
-              <div>
-                Desain dan media sosial
-                <small>Chief Creative · Youth Ranger Indonesia</small>
-              </div>
-            </div>
           </figure>
         </div>
       </section>
