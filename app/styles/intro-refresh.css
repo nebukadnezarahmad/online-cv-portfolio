@@ -281,12 +281,22 @@
 }
 @media (max-width: 700px) {
   .hero { overflow-x: clip; padding-top: 44px; }
+  .hero-scroll { overflow-x: clip; }
+  .hero-copy { width: 100%; }
+  .hero .intro { line-height: 1.4; }
+  .hero h1 { line-height: 1.02; }
+  .hero-role { line-height: 1.25; }
+  .hero-summary { max-width: 38ch; margin-inline: auto; line-height: 1.65; }
+  .hero-actions { gap: 10px; }
+  .hero .button { min-height: 48px; }
+  .portrait-entrance { margin-top: 34px; }
   .hero-artboard { min-height: 410px; border-radius: 19px; }
-  .hero-reel-top { left: 18px; right: 18px; font-size: 9px; }
+  .hero-reel-top { top: 17px; left: 16px; right: 16px; gap: 8px; font-size: 8px; }
   .hero-reel-bottom { padding: 36px 18px 18px; }
   .hero-reel-bottom p { font-size: 19px; }
   .hero-reel-controls { gap: 9px; }
-  .hero-reel-step { font-size: 9px; }
+  .hero-reel-step { font-size: 9px; line-height: 1.25; }
+  .hero-reel-toggle { flex: 0 0 34px; width: 34px; height: 34px; }
   .hero-scene-person { left: -18%; width: 138%; height: 77%; }
   .hero-scene-card--felsius { top: 22%; left: -5%; width: 39%; }
   .hero-scene-card--sigap { top: 57%; right: -10%; width: 55%; }
@@ -299,6 +309,17 @@
   .about-work { grid-template-columns: 1fr; gap: 14px; }
   .about-work-card { min-height: 250px; }
   .about-work-card > span { right: 20px; bottom: 20px; left: 20px; }
+  .skill-ribbon { margin-top: 38px; }
+  .skill-ribbon-track { gap: 32px; font-size: 16px; }
+  .skill-ribbon-track span::after { margin-left: 32px; }
+  .impact-grid dt { line-height: 1.1; }
+  .section-heading { gap: 14px; margin-bottom: 32px; }
+  .section-heading h2 { max-width: 100%; overflow-wrap: anywhere; }
+  .website-card .website-copy, .website-card:nth-child(even) .website-copy { gap: 10px; }
+  .website-actions .button { min-height: 46px; }
+  .capability-card { top: 70px; margin-bottom: 40px; min-height: auto; }
+  .capability-visual { min-height: 290px; }
+  #kontak .contact-form { padding: 22px 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .about-work-card img { transition: none; }
