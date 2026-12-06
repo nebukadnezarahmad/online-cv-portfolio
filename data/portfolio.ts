@@ -1,5 +1,21 @@
 export const projects = [
   {
+    title: "Portfolio Managerial Nawwa",
+    category: "Freelance & pekerjaan",
+    description:
+      "Website portofolio yang saya bangun untuk menampilkan profil, pengalaman manajerial, kiprah organisasi, prestasi, dan liputan media Nawwa.",
+    note: "Preview live · gulir di dalam bingkai untuk menjelajahi.",
+    address: "managerialnawwa.github.io",
+    preview: "https://managerialnawwa.github.io/",
+    demo: false,
+    links: [
+      {
+        href: "https://managerialnawwa.github.io/",
+        label: "Buka website ↗",
+      },
+    ],
+  },
+  {
     title: "Mutawwifmu",
     category: "Freelance & pekerjaan",
     description:
